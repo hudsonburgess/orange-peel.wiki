@@ -1,0 +1,1 @@
+- https://ljn.io/posts/publishing-typescript-projects-with-npm/
